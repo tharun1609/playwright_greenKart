@@ -1,0 +1,32 @@
+{
+  "name": "playwright_greenkart",
+  "version": "1.0.0",
+  "description": "End-to-end UI automation suite (Playwright + TypeScript) with Page Object Model, custom fixtures, data-driven tests from JSON and MySQL, and GitHub Actions CI. Targets the GreenKart and SauceDemo practice apps.",
+  "scripts": {
+    "test": "playwright test",
+    "typecheck": "tsc --noEmit",
+    "test:headed": "playwright test --headed",
+    "test:chromium": "playwright test --project=chromium",
+    "report": "playwright show-report"
+  },
+  "keywords": [
+    "playwright",
+    "typescript",
+    "test-automation",
+    "sdet",
+    "qa",
+    "page-object-model",
+    "e2e",
+    "data-driven-testing"
+  ],
+  "author": "K.G. Tharun Adhithya",
+  "license": "MIT",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.60.0",
+    "@types/node": "^25.8.0",
+    "dotenv": "^16.4.5",
+    "mysql2": "^3.22.3",
+    "typescript": "^7.0.2"
+  }
+}
